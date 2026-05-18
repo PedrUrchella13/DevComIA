@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>TicketMaint</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <h1>⚙️ TicketMaint</h1>
+    <div class="nav">
+        <button onclick="abrirModal()">Novo Chamado</button>
+        <a href="chamados.html">Cronograma</a>
+    </div>
+</header>
+
+<!-- BANNER -->
+<section class="banner">
+    <div class="overlay">
+        <h2>Controle total da sua manutenção</h2>
+        <p>Menos downtime. Mais produção.</p>
+        <button onclick="abrirModal()" class="btn-cta">Criar Chamado</button>
+    </div>
+</section>
+
+<!-- RESUMO -->
+<section class="stats">
+    <div class="stat-card">
+        <span>Chamados totais feitos</span>
+        <strong id="totalChamados">0</strong>
+    </div>
+    <div class="stat-card">
+        <span>Máquinas em manutenção</span>
+        <strong id="maquinasManutencao">0</strong>
+    </div>
+    <div class="stat-card">
+        <span>Reparos já feitos</span>
+        <strong id="reparosFeitos">0</strong>
+    </div>
+</section>
+
+<!-- CHAMADOS RECENTES -->
+<section class="recent">
+    <h2>Últimos Chamados</h2>
+    <div id="painel"></div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>Novo Chamado</h2>
+
+        <select id="maquina">
+            <option>Injetora</option>
+            <option>Torno</option>
+            <option>Prensa</option>
+        </select>
+
+        <input type="text" id="setor" placeholder="Setor">
+
+        <select id="gravidade">
+            <option>Baixa</option>
+            <option>Média</option>
+            <option>Alta</option>
+        </select>
+
+        <button onclick="criarChamado()">Salvar</button>
+        <button onclick="fecharModal()">Cancelar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
